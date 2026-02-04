@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MajaniIPT102Domain\MajaniIPT102Domain.csproj" />
+    <ProjectReference Include="..\MajaniIPT102Repository\MajaniIPT102Repository.csproj" />
+  </ItemGroup>
+
+</Project>

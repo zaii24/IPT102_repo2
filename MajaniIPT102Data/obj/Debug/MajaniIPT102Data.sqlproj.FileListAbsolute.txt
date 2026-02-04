@@ -1,0 +1,10 @@
+C:\IPT102\IPT102 - 2\MajaniIPT102Solution\MajaniIPT102Data\bin\Debug\MajaniIPT102Data.dacpac
+C:\IPT102\IPT102 - 2\MajaniIPT102Solution\MajaniIPT102Data\bin\Debug\MajaniIPT102Data.dll
+C:\IPT102\IPT102 - 2\MajaniIPT102Solution\MajaniIPT102Data\bin\Debug\MajaniIPT102Data.pdb
+C:\IPT102\IPT102 - 2\MajaniIPT102Solution\MajaniIPT102Data\obj\Debug\MajaniIPT102Data.sqlproj.AssemblyReference.cache
+C:\IPT102\IPT102 - 2\MajaniIPT102Solution\MajaniIPT102Data\obj\Debug\Model.xml
+C:\IPT102\IPT102 - 2\MajaniIPT102Solution\MajaniIPT102Data\obj\Debug\refactor.xml
+C:\IPT102\IPT102 - 2\MajaniIPT102Solution\MajaniIPT102Data\obj\Debug\postdeploy.sql
+C:\IPT102\IPT102 - 2\MajaniIPT102Solution\MajaniIPT102Data\obj\Debug\predeploy.sql
+C:\IPT102\IPT102 - 2\MajaniIPT102Solution\MajaniIPT102Data\obj\Debug\MajaniIPT102Data.dll
+C:\IPT102\IPT102 - 2\MajaniIPT102Solution\MajaniIPT102Data\obj\Debug\MajaniIPT102Data.pdb

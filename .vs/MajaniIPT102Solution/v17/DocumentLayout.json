@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|c:\\users\\user\\source\\repos\\ipt102-repo\\majaniipt102solution\\majaniipt102wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|solutionrelative:majaniipt102wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|c:\\users\\user\\source\\repos\\ipt102-repo\\majaniipt102solution\\majaniipt102wpf\\view models\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|solutionrelative:majaniipt102wpf\\view models\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|c:\\users\\user\\source\\repos\\ipt102-repo\\majaniipt102solution\\majaniipt102wpf\\view models\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|solutionrelative:majaniipt102wpf\\view models\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{351AD5B9-E5EA-40F4-8384-B2DFF99509F7}|MajaniIPT102Repository\\MajaniIPT102Repository.csproj|c:\\users\\user\\source\\repos\\ipt102-repo\\majaniipt102solution\\majaniipt102repository\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{351AD5B9-E5EA-40F4-8384-B2DFF99509F7}|MajaniIPT102Repository\\MajaniIPT102Repository.csproj|solutionrelative:majaniipt102repository\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|c:\\users\\user\\source\\repos\\ipt102-repo\\majaniipt102solution\\majaniipt102wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|solutionrelative:majaniipt102wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|c:\\users\\user\\source\\repos\\ipt102-repo\\majaniipt102solution\\majaniipt102wpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|solutionrelative:majaniipt102wpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|c:\\users\\user\\source\\repos\\ipt102-repo\\majaniipt102solution\\majaniipt102wpf\\majaniipt102wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FB81682E-B202-48BC-A63E-E9B01C40F594}|MajaniIPT102WPF\\MajaniIPT102WPF.csproj|solutionrelative:majaniipt102wpf\\majaniipt102wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\View Models\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "MajaniIPT102WPF\\View Models\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\View Models\\MainViewModel.cs",
+              "RelativeToolTip": "MajaniIPT102WPF\\View Models\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:44:35.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "baseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\View Models\\baseViewModel.cs",
+              "RelativeDocumentMoniker": "MajaniIPT102WPF\\View Models\\baseViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\View Models\\baseViewModel.cs",
+              "RelativeToolTip": "MajaniIPT102WPF\\View Models\\baseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:40:40.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102Repository\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "MajaniIPT102Repository\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102Repository\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "MajaniIPT102Repository\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:36:55.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\App.xaml",
+              "RelativeDocumentMoniker": "MajaniIPT102WPF\\App.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\App.xaml",
+              "RelativeToolTip": "MajaniIPT102WPF\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T23:30:38.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MajaniIPT102WPF\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\App.xaml.cs",
+              "RelativeToolTip": "MajaniIPT102WPF\\App.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:30:37.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "MajaniIPT102WPF\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\AssemblyInfo.cs",
+              "RelativeToolTip": "MajaniIPT102WPF\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:30:35.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MajaniIPT102WPF",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\MajaniIPT102WPF.csproj",
+              "RelativeDocumentMoniker": "MajaniIPT102WPF\\MajaniIPT102WPF.csproj",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\IPT102-repo\\MajaniIPT102Solution\\MajaniIPT102WPF\\MajaniIPT102WPF.csproj",
+              "RelativeToolTip": "MajaniIPT102WPF\\MajaniIPT102WPF.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-03T23:29:35.25Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

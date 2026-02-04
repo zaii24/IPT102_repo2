@@ -1,0 +1,7 @@
+﻿CREATE PROCEDURE [dbo].[DeleteRoom]
+	@RoomID NVARCHAR(50) = NULL
+AS
+BEGIN
+	DELETE FROM [dbo].[Room]
+	WHERE [RoomID] = @RoomID
+END
